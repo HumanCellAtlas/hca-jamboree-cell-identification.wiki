@@ -1,1 +1,2 @@
-# Summary of Ideas from the First HCA Jamboree at Hinxton (August 2017)
+# First HCA Jamboree at Hinxton (August 2017)
+## Summary of Ideas
